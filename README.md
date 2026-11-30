@@ -48,8 +48,8 @@
 
 ```powershell
 # 1. 克隆仓库或解压源码发布包
-git clone https://github.com/<YukinoWei>/billion-context-studio.git
-cd billion-context-studio
+git clone https://github.com/<YukinoWei>/Antigravity-billion-context.git
+cd Antigravity-billion-context
 
 # 2. 一键安装到 ~/.gemini/config/plugins/billion-context 并热重载 MCP
 python bili.py install
