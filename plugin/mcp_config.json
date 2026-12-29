@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "acp": {
+      "command": "python3",
+      "args": ["${PLUGIN_ROOT}/server/mcp_server.py", "--data-dir", "${PLUGIN_DATA}"]
+    }
+  }
+}
